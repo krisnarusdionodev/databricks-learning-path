@@ -43,7 +43,7 @@ button,.btn,.opt{font:600 16px Overpass,sans-serif;min-height:44px;padding:8px 1
 button:hover,.btn:hover{background:color-mix(in srgb,var(--ink) 8%,transparent)}
 button:focus-visible,.btn:focus-within{outline:3px solid var(--mag);outline-offset:2px}
 button.pri{background:var(--ink);color:var(--land)}
-.opt{cursor:default}
+.opt{cursor:default;display:block}
 button.ok,.opt.ok{border-color:var(--ok);background:color-mix(in srgb,var(--ok) 15%,transparent)}
 button.bad,.opt.bad{border-color:var(--bad);background:color-mix(in srgb,var(--bad) 12%,transparent)}
 button:disabled{cursor:default;opacity:.9}
